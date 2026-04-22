@@ -8,7 +8,7 @@ plugins {
 }
 
 android {
-    namespace = "org.openfoodfacts.app"
+    namespace = "com.nutrology.app"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
@@ -23,7 +23,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "org.openfoodfacts.scanner"
+        applicationId = "com.nutrology.app"
         minSdk = flutter.minSdkVersion
         targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode

@@ -1,4 +1,4 @@
-package org.openfoodfacts.app
+package com.nutrology.app
 
 import io.flutter.embedding.android.FlutterActivity
 

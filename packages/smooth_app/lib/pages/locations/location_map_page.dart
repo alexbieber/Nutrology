@@ -54,7 +54,7 @@ class LocationMapPage extends StatelessWidget {
         children: <Widget>[
           TileLayer(
             urlTemplate: 'https://tile.openstreetmap.org/{z}/{x}/{y}.png',
-            userAgentPackageName: 'org.openfoodfacts.app',
+            userAgentPackageName: 'com.nutrology.app',
           ),
           MarkerLayer(
             markers: <Marker>[

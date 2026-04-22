@@ -11,7 +11,7 @@ void main() {
     barcodeScanner: const ScannerZXing(),
     appStore: URIAppStore(
       Uri.parse(
-        'https://www.amazon.com/gp/mas/dl/android?p=org.openfoodfacts.scanner',
+        'https://www.amazon.com/gp/mas/dl/android?p=com.nutrology.app',
       ),
     ),
     scannerLabel: ScannerLabel.ZXing,

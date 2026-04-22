@@ -1,4 +1,4 @@
-package org.openfoodfacts.scanner
+package com.nutrology.app
 
 
 import androidx.annotation.NonNull

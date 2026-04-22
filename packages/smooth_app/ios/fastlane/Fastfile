@@ -13,7 +13,7 @@ platform :ios do
   desc "Push a new beta build to TestFlight"
   lane :beta do
 
-    APP_IDENTIFIER = "org.openfoodfacts.scanner"
+    APP_IDENTIFIER = "com.nutrology.app"
     
     puts "Releasing beta version for identifier #{APP_IDENTIFIER}"
 
@@ -23,7 +23,7 @@ platform :ios do
       use_automatic_signing: false,
       build_configurations: "Release",
       code_sign_identity: 'iPhone Distribution',
-      profile_name: 'match AppStore org.openfoodfacts.scanner',
+      profile_name: 'match AppStore com.nutrology.app',
       targets: ["Runner"]
     )
   
@@ -40,7 +40,7 @@ platform :ios do
       export_method: "app-store",
       export_options: {
           provisioningProfiles: {
-              "org.openfoodfacts.scanner" => "match AppStore org.openfoodfacts.scanner", 
+              "com.nutrology.app" => "match AppStore com.nutrology.app", 
           }
       }
     )
